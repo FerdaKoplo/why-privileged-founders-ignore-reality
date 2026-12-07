@@ -1,0 +1,2 @@
+OpenAlex Terms Notice (acknowledged 2026-12-07):
+Users should check the terms at https://help.openalex.org/ and always check the license of the papers retrieved by the skill for any restrictions.
