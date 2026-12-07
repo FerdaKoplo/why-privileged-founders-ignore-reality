@@ -60,9 +60,11 @@ Before delivering a long-form answer in chat:
 3. Update both the English `Hub - *.md` and Indonesian `Hub - * (ID).md` files so no note is orphaned.
 
 ### 4. Validate Before Replying
+Activate `obsidian-bilingual-validator` and run the bilingual vault audit:
+```bash
+python3 .agents/skills/obsidian-bilingual-validator/scripts/audit_vault.py
+```
 Verify:
+- Zero errors across EN/ID note parity, YAML frontmatter, `[[pdf/...]]` links, internal `[[wikilinks]]`, and hub backlinks.
 - Every created/updated English note in `notes/` has a paired `(ID)` translation in `notes_id/`.
-- Every note has valid YAML frontmatter (`type`, `classification`, `status`, `tags`, `sources`/`pdf`).
-- Every cited PDF filename actually exists in `pdf/` (or is clearly marked as an external source/DOI).
-- Both English and Indonesian hub notes link to all newly created notes.
 - Report the clickable `file://` links to the vault notes created/updated alongside a concise synthesis.
