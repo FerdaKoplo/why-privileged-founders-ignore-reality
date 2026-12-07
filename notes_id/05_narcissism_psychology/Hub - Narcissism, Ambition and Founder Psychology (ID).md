@@ -21,6 +21,13 @@ Induk: [[00_MOC - Why Privileged Founders Ignore Reality (ID)]] | English: [[Hub
 > [!abstract] Ruang Lingkup Klasifikasi
 > Mengkaji narsisisme grandiosa dan rentan, sifat *Dark Triad* (narsisisme, Machiavellianisme, psikopati), pertukaran sosial yang merusak dalam tim pendiri, serta bagaimana pertahanan ego menciptakan ketulian terhadap umpan balik.
 
+## PDF Sumber (`pdf/narcissism_psychology/`)
+- [[pdf/narcissism_psychology/Narcissism and Entrepreneurship - A Systematic Review and an Agenda for Future Research.pdf]]
+- [[pdf/narcissism_psychology/Effect of Narcissism, Psychopathy, and Machiavellianism on Entrepreneurial Intention.pdf]]
+- [[pdf/narcissism_psychology/Transformational Leader or Narcissist - How Grandiose Narcissists Can Create and Destroy Organizations.pdf]]
+- [[pdf/narcissism_psychology/Dark Entrepreneurship, the Dark Triad and Its Potential Light Triad Realization.pdf]]
+- [[pdf/narcissism_psychology/Founder personality and harmful social exchanges within new venture teams.pdf]]
+
 ## Catatan Literatur & Mekanisme (Bahasa Indonesia)
 - [[Lit - Brownell & Embry 2024 - Founder Personality and Harmful Social Exchanges (ID)]]
 - [[Lit - Cooke 2020 - Dark Entrepreneurship Dark Triad and Light Triad (ID)]]

@@ -21,6 +21,29 @@ Induk: [[00_MOC - Why Privileged Founders Ignore Reality (ID)]] | English: [[Hub
 > [!abstract] Ruang Lingkup Klasifikasi
 > Menelaah latar belakang pendiri, privilese, akses elite, ketimpangan peluang, modal sosial, identitas sosial hibrida, ekosistem *hype*, serta respons terhadap krisis dan keputusan *pivot*.
 
+## Tema Utama yang Diekstrak
+- Akses elite & ketimpangan peluang (*inequality of opportunity*)
+- *Hype* dan pensinyalan ekosistem (*"grow fast, fail slowly"*)
+- Identitas sosial, jejaring strategis, dan keputusan *pivot* di bawah ketidakpastian
+- Bukti eksperimental & lapangan mengenai *overconfidence* dan *overplacement* pendiri
+
+## PDF Sumber (`pdf/knowing_the_person/`)
+Sorotan korpus terpilih (28 studi unik pada disk):
+- [[pdf/knowing_the_person/klingler-vidra-et-al-2025-post-industrialization-and-social-inclusion-elite-access-to-high-performing-entrepreneurship.pdf]]
+- [[pdf/knowing_the_person/World Economy - 2023 - Zhou - The effect of inequality of opportunity on entrepreneurship  Evidence from China.pdf]]
+- [[pdf/knowing_the_person/Embedding against the odds  how high-skilled immigrant entrepreneurs navigate constrained ecosystems through strategic networking.pdf]]
+- [[pdf/knowing_the_person/European Management Review - 2026 - Pittino - Founders  hybrid social identities and radical innovation in new.pdf]]
+- [[pdf/knowing_the_person/Hype-in-entrepreneurial-settings.pdf]]
+- [[pdf/knowing_the_person/herzog-et-al-2026-grow-fast-fail-slowly-untrepreneurial-ecosystems-and-the-fast-failure-paradox.pdf]]
+- [[pdf/knowing_the_person/Early-stage-business-model-experimentation-and-pivoting.pdf]]
+- [[pdf/knowing_the_person/(143-159)+From+Entrepreneurs+to+Startups_+Rethinking+Pivot+Decisions+through+a.pdf]]
+- [[pdf/knowing_the_person/Strategic Change - 2025 - Giansoldati - From Crisis to Response  How Start‐Up Founders Navigate Uncertainty Through.pdf]]
+- [[pdf/knowing_the_person/Overconfidence_Yang_Gaulin_Seegert.pdf]]
+- [[pdf/knowing_the_person/when-deciding-creates-overconfidence.pdf]]
+- [[pdf/knowing_the_person/Southern Economic Journal - 2025 - Deck - The Discouraging Effect of Overconfidence.pdf]]
+- [[pdf/knowing_the_person/Strategic Change - 2025 - Vörös - Overplacement and Market Entry Decisions  A Modified Market Entry Game to Detect Nascent.pdf]]
+- [[pdf/knowing_the_person/Overconfidence  misjudgment  and entry in experimental entrepreneurial markets  evidence from Panama.pdf]]
+
 ## Catatan Literatur & Mekanisme (Bahasa Indonesia)
 - [[Lit - Adeel et al 2026 - Immigrant Entrepreneurs Strategic Networking (ID)]]
 - [[Lit - Apriliani & Juhari 2026 - Rethinking Pivot Decisions (ID)]]
