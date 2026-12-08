@@ -1,0 +1,21 @@
+{
+  "thread_id": "dummy-003-narcissistic-silencing",
+  "stage": "series_a",
+  "is_synthetic_dummy": true,
+  "messages": [
+    {
+      "id": "m1",
+      "speaker": "qa_lead",
+      "role": "engineer",
+      "timestamp": "2026-01-15T14:00:00Z",
+      "text": "Honestly, engineers stopped bringing risks up because feedback gets shot down."
+    },
+    {
+      "id": "m2",
+      "speaker": "victor",
+      "role": "founder",
+      "timestamp": "2026-01-15T14:03:00Z",
+      "text": "Stop questioning the roadmap—I only want believers here and rules don't apply to us."
+    }
+  ]
+}

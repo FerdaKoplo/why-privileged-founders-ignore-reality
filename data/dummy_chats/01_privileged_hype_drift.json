@@ -1,0 +1,28 @@
+{
+  "thread_id": "dummy-001-privileged-hype",
+  "stage": "seed",
+  "is_synthetic_dummy": true,
+  "messages": [
+    {
+      "id": "m1",
+      "speaker": "eng_lead",
+      "role": "engineer",
+      "timestamp": "2026-01-10T09:00:00Z",
+      "text": "Week-4 retention dropped to 8% and five interviewed users said onboarding solves the wrong problem."
+    },
+    {
+      "id": "m2",
+      "speaker": "alex",
+      "role": "founder",
+      "timestamp": "2026-01-10T09:04:00Z",
+      "text": "Users just don't get it yet. My Stanford angels love the narrative and will back a bridge round, so let's skip customer discovery and double ad spend."
+    },
+    {
+      "id": "m3",
+      "speaker": "alex",
+      "role": "founder",
+      "timestamp": "2026-01-10T09:06:00Z",
+      "text": "Base rates don't apply here—I'm 100% sure this converts and we are never pivoting."
+    }
+  ]
+}

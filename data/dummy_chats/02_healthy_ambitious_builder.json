@@ -1,0 +1,28 @@
+{
+  "thread_id": "dummy-002-healthy-ambitious",
+  "stage": "seed",
+  "is_synthetic_dummy": true,
+  "messages": [
+    {
+      "id": "m1",
+      "speaker": "pm_lead",
+      "role": "product",
+      "timestamp": "2026-01-12T10:00:00Z",
+      "text": "Activation is flat at 18% after the latest release."
+    },
+    {
+      "id": "m2",
+      "speaker": "maya",
+      "role": "founder",
+      "timestamp": "2026-01-12T10:05:00Z",
+      "text": "We still want 50 enterprise teams this quarter, but let's freeze spend, interview 10 churned users, and run a 14-day test with clear kill criteria."
+    },
+    {
+      "id": "m3",
+      "speaker": "maya",
+      "role": "founder",
+      "timestamp": "2026-01-12T10:07:00Z",
+      "text": "Please challenge my assumptions—I'm ready to pivot if the hypothesis fails."
+    }
+  ]
+}
