@@ -76,6 +76,7 @@ class ChatThread:
     messages: tuple[ChatMessage, ...]
     stage: VentureStage = VentureStage.UNKNOWN
     is_synthetic_dummy: bool = True
+    attributed_speakers: bool = True
 
     def __post_init__(self) -> None:
         if not self.thread_id.strip():

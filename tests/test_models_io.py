@@ -5,7 +5,12 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from reality_drift.io import load_thread_json, parse_thread_dict, report_to_json
+from reality_drift.io import (
+    load_thread_json,
+    parse_anonymized_message_list,
+    parse_thread_dict,
+    report_to_json,
+)
 from reality_drift.models import (
     ClassificationAxis,
     DiagnosticReport,
@@ -111,6 +116,28 @@ class TestModelsAndIO(unittest.TestCase):
         encoded = json.loads(report_to_json(report))
         self.assertEqual(encoded["verdict"], "low_signal")
         self.assertEqual(encoded["signals"][0]["axis"], "judgment_distortion")
+
+    def test_parse_anonymized_export_list_and_datasets(self) -> None:
+        thread = parse_anonymized_message_list(
+            [
+                {"timestamp": "2026-05-19T16:40", "message": "Hello team"},
+                {"timestamp": "2026-05-19T16:41", "message": "   "},
+                {"timestamp": "2026-05-19T16:42", "message": "Next item"},
+            ],
+            thread_id="anon-test",
+        )
+        self.assertFalse(thread.attributed_speakers)
+        self.assertEqual(len(thread.messages), 2)
+        self.assertEqual(thread.messages[0].id, "msg-0001")
+        self.assertEqual(thread.messages[1].id, "msg-0003")
+
+        datasets_dir = Path(__file__).resolve().parent.parent / "data" / "datasets"
+        gc1 = load_thread_json(datasets_dir / "anonymized_gc_01.json")
+        gc2 = load_thread_json(datasets_dir / "anonymized_gc_02.json")
+        self.assertFalse(gc1.attributed_speakers)
+        self.assertEqual(gc1.thread_id, "anonymized_gc_01")
+        self.assertEqual(len(gc1.messages), 348)
+        self.assertEqual(len(gc2.messages), 253)
 
 
 if __name__ == "__main__":
