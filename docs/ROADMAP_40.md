@@ -15,12 +15,12 @@ An iterative, test-driven software engineering roadmap turning the research find
 10. **Iter 10:** `RealityDriftClassifier` aggregator, CLI (`python3 -m reality_drift`), curated synthetic dummy JSON fixtures (`data/dummy_chats/`), and end-to-end tests.
 
 ## Phase 2 — Time-Series Drift & Dissent-Silencing Graph (Iterations 11–20)
-11. Message-sequence timeline index and stage metadata weighting.
-12. Confidence-escalation curve across turns (`Boyle et al., 2025`).
-13. Speaker role-pair interaction graph (`engineer -> founder`, `cofounder -> founder`).
-14. Dissent-silencing / withdrawal detector (`Brownell & Embry, 2024`; `Lafuente et al., 2025`).
-15. Metric-warning -> hype/blame rebuttal pair detector.
-16. Venture-stage risk multipliers (`nascent`, `seed`, `series_a`).
+11. **Iter 11 (Done):** Anonymized `[{timestamp, message}]` export adapter (`parse_anonymized_message_list`) + dataset ingestion (`data/datasets/`).
+12. **Iter 12 (Done):** Unattributed-speaker detector mode + bilingual EN/ID/slang signal & calibration rules.
+13. **Iter 13 (Done):** `TemporalContradictionDetector` for multi-turn pitch-vs-reality decoupling (`Spivack et al., 2025`).
+14. **Iter 14 (Done):** Classifier integration, real-style dataset E2E tests, and false-positive checks.
+15. Speaker role-pair interaction graph (`engineer -> founder`, `cofounder -> founder`).
+16. Dissent-silencing / withdrawal detector (`Brownell & Embry, 2024`; `Lafuente et al., 2025`).
 17. Turning-point locator (identifying exact message ID where drift begins).
 18. Thread summary statistics (speaker dominance, pushback survival rate).
 19. Markdown timeline report formatter for Obsidian embedding.

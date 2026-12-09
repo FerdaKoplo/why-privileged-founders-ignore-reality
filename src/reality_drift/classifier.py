@@ -8,6 +8,7 @@ from reality_drift.detectors.ego_silencing import EgoDefensiveSilencingDetector
 from reality_drift.detectors.identity_lock_in import IdentityLockInDetector
 from reality_drift.detectors.judgment_distortion import JudgmentDistortionDetector
 from reality_drift.detectors.privilege_buffer import PrivilegeBufferDetector
+from reality_drift.detectors.temporal_contradiction import TemporalContradictionDetector
 from reality_drift.detectors.uncalibrated_ambition import UncalibratedAmbitionDetector
 from reality_drift.models import (
     ChatThread,
@@ -53,16 +54,23 @@ class RealityDriftClassifier:
             EgoDefensiveSilencingDetector(),
         )
         self._calibration_detector = CalibrationDetector()
+        self._temporal_detector = TemporalContradictionDetector()
 
     def classify(self, thread: ChatThread) -> DiagnosticReport:
         """Analyze a ChatThread and return a structured DiagnosticReport."""
         all_signals: list[SignalMatch] = []
         axis_scores: dict[str, float] = {}
 
+        temporal_hits = self._temporal_detector.detect(thread)
+        all_signals.extend(temporal_hits)
+
         for detector in self._pathology_detectors:
             hits = detector.detect(thread)
             all_signals.extend(hits)
-            axis_scores[detector.axis.value] = detector.score(hits)
+            combined_axis_hits = [
+                sig for sig in all_signals if sig.axis == detector.axis
+            ]
+            axis_scores[detector.axis.value] = detector.score(combined_axis_hits)
 
         cal_hits = self._calibration_detector.detect(thread)
         all_signals.extend(cal_hits)
