@@ -5,38 +5,45 @@
   "messages": [
     {
       "id": "m1",
-      "speaker": "tara",
+      "speaker": "qa_lia",
       "role": "engineer",
-      "timestamp": "2026-06-11T11:00:00Z",
-      "text": "Compliance flagged two audit gaps in our automated billing flow before Friday's launch."
+      "timestamp": "2026-09-10T14:00:00Z",
+      "text": "We found three audit-logging bugs that could violate enterprise compliance requirements if we launch Friday."
     },
     {
       "id": "m2",
-      "speaker": "ken",
-      "role": "engineer",
-      "timestamp": "2026-06-11T11:03:00Z",
-      "text": "Honestly, half the team stopped bringing risks up last month because people feel afraid to tell the founder bad news."
+      "speaker": "founder_victor",
+      "role": "founder",
+      "timestamp": "2026-09-10T14:02:00Z",
+      "text": "Stop questioning the launch date. I'm the CEO here—rules don't apply to us when we're moving fast."
     },
     {
       "id": "m3",
-      "speaker": "victor",
-      "role": "founder",
-      "timestamp": "2026-06-11T11:06:00Z",
-      "text": "Stop questioning the launch date. I'm the CEO here—stay in your lane and stop being negative."
+      "speaker": "dev_kevin",
+      "role": "engineer",
+      "timestamp": "2026-09-10T14:05:00Z",
+      "text": "Sorry, just flagging it because two enterprise prospects asked for SOC2 logs in writing."
     },
     {
       "id": "m4",
-      "speaker": "victor",
+      "speaker": "founder_victor",
       "role": "founder",
-      "timestamp": "2026-06-11T11:08:00Z",
-      "text": "Compliance experts are wrong about speed. Rules don't apply to us at this stage, and I only want believers on this rocketship—get on board or leave."
+      "timestamp": "2026-09-10T14:07:00Z",
+      "text": "I only want believers on this team. Stop being negative and get on board or leave."
     },
     {
       "id": "m5",
-      "speaker": "tara",
+      "speaker": "qa_lia",
       "role": "engineer",
-      "timestamp": "2026-06-11T11:12:00Z",
+      "timestamp": "2026-09-10T14:15:00Z",
       "text": "Understood."
+    },
+    {
+      "id": "m6",
+      "speaker": "dev_kevin",
+      "role": "engineer",
+      "timestamp": "2026-09-10T14:22:00Z",
+      "text": "(DM to QA): Honestly I've stopped bringing risks up in the main channel—nobody dares challenge him anymore."
     }
   ]
 }

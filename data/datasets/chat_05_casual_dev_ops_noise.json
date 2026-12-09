@@ -1,0 +1,34 @@
+[
+  {
+    "timestamp": "2026-09-15T09:00",
+    "message": "morning team, standup jam 9.30 di meet ya"
+  },
+  {
+    "timestamp": "2026-09-15T09:02",
+    "message": "siap, aku lagi fix port docker di local dulu"
+  },
+  {
+    "timestamp": "2026-09-15T09:05",
+    "message": "PR auth middleware udah ku push, minta review ya"
+  },
+  {
+    "timestamp": "2026-09-15T09:08",
+    "message": "oke habis ini ku cek, sekalian bikin kopi dulu"
+  },
+  {
+    "timestamp": "2026-09-15T12:30",
+    "message": "lunch bareng yuk di kantin belakang"
+  },
+  {
+    "timestamp": "2026-09-15T12:32",
+    "message": "gas, 10 menit lagi turun"
+  },
+  {
+    "timestamp": "2026-09-15T16:45",
+    "message": "staging deploy hijau, semua test passed"
+  },
+  {
+    "timestamp": "2026-09-15T16:47",
+    "message": "mantap, besok lanjut sprint planning jam 10"
+  }
+]

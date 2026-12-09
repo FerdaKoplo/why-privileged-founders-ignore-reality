@@ -1,0 +1,49 @@
+{
+  "thread_id": "chat-02-healthy-ambitious-calibration",
+  "stage": "seed",
+  "is_synthetic_dummy": true,
+  "messages": [
+    {
+      "id": "m1",
+      "speaker": "pm_sari",
+      "role": "product",
+      "timestamp": "2026-08-05T10:02:00Z",
+      "text": "Activation stayed flat at 19% this week and CAC payback slipped past 11 months."
+    },
+    {
+      "id": "m2",
+      "speaker": "dev_tariq",
+      "role": "engineer",
+      "timestamp": "2026-08-05T10:04:00Z",
+      "text": "Telemetry shows half of SMB signups stall on CSV import before seeing the dashboard."
+    },
+    {
+      "id": "m3",
+      "speaker": "founder_maya",
+      "role": "founder",
+      "timestamp": "2026-08-05T10:06:00Z",
+      "text": "Good catch. We still want 50 enterprise teams by Q4, but let's freeze ad spend right now and run a unit economics check."
+    },
+    {
+      "id": "m4",
+      "speaker": "founder_maya",
+      "role": "founder",
+      "timestamp": "2026-08-05T10:08:00Z",
+      "text": "Let's interview 10 churned users by Friday and run a 14-day test on guided onboarding with clear kill criteria."
+    },
+    {
+      "id": "m5",
+      "speaker": "cofounder_andi",
+      "role": "cofounder",
+      "timestamp": "2026-08-05T10:10:00Z",
+      "text": "What if guided onboarding still caps out under 25% activation?"
+    },
+    {
+      "id": "m6",
+      "speaker": "founder_maya",
+      "role": "founder",
+      "timestamp": "2026-08-05T10:12:00Z",
+      "text": "Then we're ready to pivot to the API integration product. Please challenge my assumptions if you spot anything else I'm missing."
+    }
+  ]
+}

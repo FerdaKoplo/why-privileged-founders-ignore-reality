@@ -1,0 +1,49 @@
+{
+  "thread_id": "chat-01-privileged-hype-pivot-refusal",
+  "stage": "seed",
+  "is_synthetic_dummy": true,
+  "messages": [
+    {
+      "id": "m1",
+      "speaker": "dev_nadia",
+      "role": "engineer",
+      "timestamp": "2026-08-03T09:12:00Z",
+      "text": "Quick heads up before standup: Day-14 retention fell from 14% to 7%, and 6 out of 8 trial teams churned right after onboarding."
+    },
+    {
+      "id": "m2",
+      "speaker": "pm_bima",
+      "role": "product",
+      "timestamp": "2026-08-03T09:14:00Z",
+      "text": "Yeah, the interviews match the drop—they say the automated workflow isn't solving their actual billing bottleneck."
+    },
+    {
+      "id": "m3",
+      "speaker": "founder_nathan",
+      "role": "founder",
+      "timestamp": "2026-08-03T09:16:00Z",
+      "text": "Honestly, users just don't get it yet because we're early to the category. My Stanford angels loved the narrative yesterday and offered a bridge round if we keep top-line signups moving."
+    },
+    {
+      "id": "m4",
+      "speaker": "cofounder_raka",
+      "role": "cofounder",
+      "timestamp": "2026-08-03T09:18:00Z",
+      "text": "Still, shouldn't we pause paid ads and test a simpler invoicing wedge before burning the bridge?"
+    },
+    {
+      "id": "m5",
+      "speaker": "founder_nathan",
+      "role": "founder",
+      "timestamp": "2026-08-03T09:20:00Z",
+      "text": "No way. Skip customer discovery for a month, double ad spend, and let's hire 10 reps. This product is who I am—we are never pivoting."
+    },
+    {
+      "id": "m6",
+      "speaker": "founder_nathan",
+      "role": "founder",
+      "timestamp": "2026-08-03T09:21:00Z",
+      "text": "Base rates don't apply to category creators; I'm 100% sure conversion catches up next quarter."
+    }
+  ]
+}
