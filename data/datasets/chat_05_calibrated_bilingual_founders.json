@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2026-06-14T13:00",
+    "message": "Target Q3 kita masih ambisius: 40 buyer B2B aktif, tapi metrik aktivasi minggu ini baru 19%."
+  },
+  {
+    "timestamp": "2026-06-14T13:03",
+    "message": "Betul, daripada kita gambling ekspansi sendiri dari nol tanpa bukti, mending kita freeze ad spend dulu."
+  },
+  {
+    "timestamp": "2026-06-14T13:06",
+    "message": "Setuju. Untuk memitigasi risiko, kita tidak langsung melakukan ekspansi besar—kita mulai dari verified sellers, pilot transactions, lalu scale berdasarkan model yang sudah tervalidasi."
+  },
+  {
+    "timestamp": "2026-06-14T13:09",
+    "message": "Ayo interview 10 churned users minggu ini dan set kill criteria yang jelas buat fitur checkout."
+  },
+  {
+    "timestamp": "2026-06-14T13:12",
+    "message": "Please challenge my assumptions ya—kalau 14-day experiment ini gagal, aku ready to pivot ke workflow tracking."
+  },
+  {
+    "timestamp": "2026-06-14T13:15",
+    "message": "Siap, kita buat estimasi sama planningnya berdasarkan forecast vs actual minggu kemarin."
+  }
+]

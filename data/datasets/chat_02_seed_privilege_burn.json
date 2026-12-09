@@ -1,0 +1,49 @@
+{
+  "thread_id": "chat-02-seed-privilege-burn",
+  "stage": "seed",
+  "is_synthetic_dummy": true,
+  "messages": [
+    {
+      "id": "m1",
+      "speaker": "priya",
+      "role": "engineer",
+      "timestamp": "2026-06-04T10:02:00Z",
+      "text": "Hey team, week-4 retention just slipped to 7% and 6 interviewed users said the dashboard doesn't fit their daily workflow."
+    },
+    {
+      "id": "m2",
+      "speaker": "devon",
+      "role": "product",
+      "timestamp": "2026-06-04T10:05:00Z",
+      "text": "Yeah, CAC payback is over 18 months right now. Maybe we pause paid ads and talk to churned accounts?"
+    },
+    {
+      "id": "m3",
+      "speaker": "lucas",
+      "role": "founder",
+      "timestamp": "2026-06-04T10:08:00Z",
+      "text": "Relax, users just don't get it yet. My Stanford angels love the narrative and already offered a bridge round."
+    },
+    {
+      "id": "m4",
+      "speaker": "lucas",
+      "role": "founder",
+      "timestamp": "2026-06-04T10:10:00Z",
+      "text": "Worst case my family fund is a safety net anyway. Let's skip customer discovery, hire 10 reps, and double ad spend this month."
+    },
+    {
+      "id": "m5",
+      "speaker": "priya",
+      "role": "engineer",
+      "timestamp": "2026-06-04T10:13:00Z",
+      "text": "Even if onboarding is broken?"
+    },
+    {
+      "id": "m6",
+      "speaker": "lucas",
+      "role": "founder",
+      "timestamp": "2026-06-04T10:15:00Z",
+      "text": "Base rates don't apply to category creators—I'm 100% sure enterprise deals will close once we hit TechCrunch."
+    }
+  ]
+}

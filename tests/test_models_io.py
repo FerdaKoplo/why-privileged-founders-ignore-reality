@@ -132,12 +132,16 @@ class TestModelsAndIO(unittest.TestCase):
         self.assertEqual(thread.messages[1].id, "msg-0003")
 
         datasets_dir = Path(__file__).resolve().parent.parent / "data" / "datasets"
-        gc1 = load_thread_json(datasets_dir / "anonymized_gc_01.json")
-        gc2 = load_thread_json(datasets_dir / "anonymized_gc_02.json")
-        self.assertFalse(gc1.attributed_speakers)
-        self.assertEqual(gc1.thread_id, "anonymized_gc_01")
-        self.assertEqual(len(gc1.messages), 348)
-        self.assertEqual(len(gc2.messages), 253)
+        chat1 = load_thread_json(datasets_dir / "chat_01_bilingual_hype_decoupling.json")
+        chat2 = load_thread_json(datasets_dir / "chat_02_seed_privilege_burn.json")
+        chat5 = load_thread_json(datasets_dir / "chat_05_calibrated_bilingual_founders.json")
+        self.assertFalse(chat1.attributed_speakers)
+        self.assertTrue(chat2.attributed_speakers)
+        self.assertFalse(chat5.attributed_speakers)
+        self.assertEqual(chat1.thread_id, "chat_01_bilingual_hype_decoupling")
+        self.assertEqual(len(chat1.messages), 10)
+        self.assertEqual(len(chat2.messages), 6)
+        self.assertEqual(len(chat5.messages), 6)
 
 
 if __name__ == "__main__":

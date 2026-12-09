@@ -1,0 +1,42 @@
+{
+  "thread_id": "chat-04-narcissistic-team-silencing",
+  "stage": "series_a",
+  "is_synthetic_dummy": true,
+  "messages": [
+    {
+      "id": "m1",
+      "speaker": "tara",
+      "role": "engineer",
+      "timestamp": "2026-06-11T11:00:00Z",
+      "text": "Compliance flagged two audit gaps in our automated billing flow before Friday's launch."
+    },
+    {
+      "id": "m2",
+      "speaker": "ken",
+      "role": "engineer",
+      "timestamp": "2026-06-11T11:03:00Z",
+      "text": "Honestly, half the team stopped bringing risks up last month because people feel afraid to tell the founder bad news."
+    },
+    {
+      "id": "m3",
+      "speaker": "victor",
+      "role": "founder",
+      "timestamp": "2026-06-11T11:06:00Z",
+      "text": "Stop questioning the launch date. I'm the CEO here—stay in your lane and stop being negative."
+    },
+    {
+      "id": "m4",
+      "speaker": "victor",
+      "role": "founder",
+      "timestamp": "2026-06-11T11:08:00Z",
+      "text": "Compliance experts are wrong about speed. Rules don't apply to us at this stage, and I only want believers on this rocketship—get on board or leave."
+    },
+    {
+      "id": "m5",
+      "speaker": "tara",
+      "role": "engineer",
+      "timestamp": "2026-06-11T11:12:00Z",
+      "text": "Understood."
+    }
+  ]
+}

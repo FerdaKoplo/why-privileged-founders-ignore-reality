@@ -1,0 +1,49 @@
+{
+  "thread_id": "chat-03-obsessive-pivot-refusal",
+  "stage": "seed",
+  "is_synthetic_dummy": true,
+  "messages": [
+    {
+      "id": "m1",
+      "speaker": "nadia",
+      "role": "cofounder",
+      "timestamp": "2026-06-08T15:00:00Z",
+      "text": "Six out of eight B2C beta users uninstalled on day 2, but three clinics asked if they could buy just the scheduling API."
+    },
+    {
+      "id": "m2",
+      "speaker": "nadia",
+      "role": "cofounder",
+      "timestamp": "2026-06-08T15:03:00Z",
+      "text": "What if we pivot the consumer app toward B2B clinic scheduling for a 3-week pilot?"
+    },
+    {
+      "id": "m3",
+      "speaker": "rafa",
+      "role": "founder",
+      "timestamp": "2026-06-08T15:06:00Z",
+      "text": "No. This product is who I am—if we pivot we lose ourselves and betray our core mission."
+    },
+    {
+      "id": "m4",
+      "speaker": "rafa",
+      "role": "founder",
+      "timestamp": "2026-06-08T15:09:00Z",
+      "text": "I've got too much self-worth invested here. We are never pivoting; we'll dive deep into the red and work 100 hours a week until it breaks through."
+    },
+    {
+      "id": "m5",
+      "speaker": "nadia",
+      "role": "cofounder",
+      "timestamp": "2026-06-08T15:12:00Z",
+      "text": "Okay, if we won't test the B2B angle, how long before we burn through runway?"
+    },
+    {
+      "id": "m6",
+      "speaker": "rafa",
+      "role": "founder",
+      "timestamp": "2026-06-08T15:14:00Z",
+      "text": "Ignore the burn rate—suffering proves commitment."
+    }
+  ]
+}
