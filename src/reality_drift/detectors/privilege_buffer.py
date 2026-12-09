@@ -53,6 +53,24 @@ PRIVILEGE_RULES: tuple[PatternRule, ...] = (
         vault_ref="Lit - Goto et al. 2025 - Professional Role Identity and Lawtech Founder Pivoting",
         roles=_FOUNDER_ROLES,
     ),
+    PatternRule(
+        rule_id="priv_id_insider_family_buffer",
+        axis=ClassificationAxis.PRIVILEGE_BUFFER,
+        pattern=r"\b(ordal|orang dalam|proposal nak wong tuo|modal (?:orang tua|keluarga)|uang keluarga)\b",
+        weight=0.35,
+        mechanism="Family backing or insider connections substituting for external market scrutiny",
+        vault_ref="Lit - Brandle et al 2025 - Social Class Origin and Entrepreneurship",
+        roles=_FOUNDER_ROLES,
+    ),
+    PatternRule(
+        rule_id="priv_id_startup_guru_hype",
+        axis=ClassificationAxis.PRIVILEGE_BUFFER,
+        pattern=r"\b(zero to one|peter thiel|medali emas|gold medal)\b",
+        weight=0.25,
+        mechanism="Competition prestige or Silicon Valley guru framing reinforcing hype register",
+        vault_ref="Lit - Kyprianou & Vedula 2025 - Cultural Perspective on How the Entrepreneurship Industry Reinforces Privilege",
+        roles=_FOUNDER_ROLES,
+    ),
 )
 
 

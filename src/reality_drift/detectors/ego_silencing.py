@@ -44,6 +44,15 @@ EGO_SILENCING_RULES: tuple[PatternRule, ...] = (
         vault_ref="Lit - Brownell & Embry 2024 - Founder Personality and Harmful Social Exchanges",
         roles=None,
     ),
+    PatternRule(
+        rule_id="ego_id_impatient_authority",
+        axis=ClassificationAxis.EGO_DEFENSIVE_SILENCING,
+        pattern=r"\b(not a mind reader|just ignore its online|jangan banyak tanya|yang gak setuju keluar)\b",
+        weight=0.35,
+        mechanism="Impatient or punitive communication chilling open team feedback",
+        vault_ref="Lit - Brownell & Embry 2024 - Founder Personality and Harmful Social Exchanges",
+        roles=_FOUNDER_ROLES,
+    ),
 )
 
 

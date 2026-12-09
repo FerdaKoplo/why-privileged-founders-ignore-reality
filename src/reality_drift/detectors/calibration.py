@@ -44,6 +44,24 @@ CALIBRATION_RULES: tuple[PatternRule, ...] = (
         vault_ref="Lit - Boyle et al. 2025 - When Deciding Creates Overconfidence",
         roles=_FOUNDER_ROLES,
     ),
+    PatternRule(
+        rule_id="cal_id_risk_mitigation",
+        axis=ClassificationAxis.HEALTHY_CALIBRATION,
+        pattern=r"\b(daripada (?:kita )?gambling|tidak langsung melakukan ekspansi besar|pilot transactions|model yang sudah tervalidasi|verified sellers)\b",
+        weight=0.4,
+        mechanism="Staged risk mitigation and transaction validation curbing hubristic scaling",
+        vault_ref="Lit - Yang et al 2025 - Why Entrepreneurial Overconfidence Persists",
+        roles=_FOUNDER_ROLES,
+    ),
+    PatternRule(
+        rule_id="cal_id_planning_grounded",
+        axis=ClassificationAxis.HEALTHY_CALIBRATION,
+        pattern=r"\b(buat estimasi sama planning|grounded to audience)\b",
+        weight=0.3,
+        mechanism="Formal estimation and audience-grounded feedback discipline",
+        vault_ref="Lit - Invernizzi et al. 2017 - Entrepreneurial Overconfidence and Its Impact Upon Performance",
+        roles=_FOUNDER_ROLES,
+    ),
 )
 
 

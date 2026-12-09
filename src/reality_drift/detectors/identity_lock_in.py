@@ -44,6 +44,15 @@ IDENTITY_RULES: tuple[PatternRule, ...] = (
         vault_ref="Lit - Curran et al 2015 - The Psychology of Passion Meta-Analysis",
         roles=_FOUNDER_ROLES,
     ),
+    PatternRule(
+        rule_id="id_id_rigid_ego_persistence",
+        axis=ClassificationAxis.IDENTITY_LOCK_IN,
+        pattern=r"\b(pantang pivot|harga mati|ini jati diri kami|bakar uang demi visi)\b",
+        weight=0.45,
+        mechanism="Identity-fused refusal to adapt core venture direction",
+        vault_ref="Lit - Burnell et al 2023 - Business Model Experimentation and Pivoting",
+        roles=_FOUNDER_ROLES,
+    ),
 )
 
 

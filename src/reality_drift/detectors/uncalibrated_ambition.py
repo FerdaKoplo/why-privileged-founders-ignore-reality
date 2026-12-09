@@ -44,6 +44,15 @@ AMBITION_RULES: tuple[PatternRule, ...] = (
         vault_ref="Lit - Szerb & Vörös 2021 - Changing Form of Overconfidence and Growth Expectations",
         roles=_FOUNDER_ROLES,
     ),
+    PatternRule(
+        rule_id="amb_id_scale_without_proof",
+        axis=ClassificationAxis.UNCALIBRATED_AMBITION,
+        pattern=r"(?<!tidak )\b(langsung ekspansi besar|tanpa validasi|pasti unicorn|kuasai semua pasar)\b",
+        weight=0.4,
+        mechanism="Unvalidated scale aspiration bypassing staged validation",
+        vault_ref="Lit - Poblete 2022 - Hubris Growth Aspirations and Entrepreneurial Phases",
+        roles=_FOUNDER_ROLES,
+    ),
 )
 
 

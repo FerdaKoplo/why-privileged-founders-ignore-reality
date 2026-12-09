@@ -33,10 +33,15 @@ class PatternRule:
             raise ValueError(f"PatternRule {self.rule_id!r} weight must be in (0, 1].")
         object.__setattr__(self, "_compiled", re.compile(self.pattern, re.IGNORECASE))
 
-    def match_message(self, message: ChatMessage) -> SignalMatch | None:
+    def match_message(
+        self,
+        message: ChatMessage,
+        allow_unattributed: bool = False,
+    ) -> SignalMatch | None:
         """Return a SignalMatch if this rule matches the message text and role."""
         if self.roles is not None and message.role not in self.roles:
-            return None
+            if not (allow_unattributed and message.role == SpeakerRole.OTHER):
+                return None
         found = self._compiled.search(message.text)
         if not found:
             return None
@@ -71,10 +76,11 @@ class RuleBasedDetector:
 
     def detect(self, thread: ChatThread) -> tuple[SignalMatch, ...]:
         """Scan all messages in the thread and collect matching signals."""
+        allow_unattributed = not thread.attributed_speakers
         matches: list[SignalMatch] = []
         for message in thread.messages:
             for rule in self.rules:
-                hit = rule.match_message(message)
+                hit = rule.match_message(message, allow_unattributed=allow_unattributed)
                 if hit is not None:
                     matches.append(hit)
         return tuple(matches)

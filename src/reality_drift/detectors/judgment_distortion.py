@@ -44,6 +44,15 @@ JUDGMENT_RULES: tuple[PatternRule, ...] = (
         vault_ref="Lit - Invernizzi et al. 2017 - Entrepreneurial Overconfidence and Its Impact Upon Performance",
         roles=_FOUNDER_ROLES,
     ),
+    PatternRule(
+        rule_id="judg_id_overprecision_blame",
+        axis=ClassificationAxis.JUDGMENT_DISTORTION,
+        pattern=r"\b(pasti laku|100% berhasil|pasar (?:belum|gak) siap|user (?:belum|gak) paham)\b",
+        weight=0.4,
+        mechanism="Bilingual overprecision and external user/market misattribution",
+        vault_ref="Lit - Yang et al 2025 - Why Entrepreneurial Overconfidence Persists",
+        roles=_FOUNDER_ROLES,
+    ),
 )
 
 
